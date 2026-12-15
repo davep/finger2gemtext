@@ -19,6 +19,7 @@ def finger_to_gemtext(
 
     Args:
         finger_content: The Finger content to convert.
+        additional_filters: Additional filters to use for conversion.
 
     Returns:
         The converted Gemtext content.
