@@ -20,7 +20,14 @@ class FingerFilter(ABC):
         """The number of lines to peek at when deciding the content type."""
 
     def peekable_lines(self, finger_content: str) -> Iterator[str]:
-        """The number of lines to peek at when deciding the content type."""
+        """The number of lines to peek at when deciding the content type.
+
+        Args:
+            finger_content: The Finger content to peek at.
+
+        Yields:
+            The lines of the Finger content, up to the number of peekable lines.
+        """
         for line_number, line in enumerate(finger_content.splitlines()):
             if line_number >= self._peekable_lines:
                 break
